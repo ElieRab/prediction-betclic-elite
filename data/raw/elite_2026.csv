@@ -20,11 +20,8 @@ season,date,home,away,hp,ap,ot,journee
 2026,2026-11-15,Chalon,Saint-Quentin,104,89,0,8
 2026,2026-11-15,JL Bourg,Nanterre,98,101,0,8
 2026,2026-11-15,Limoges,ASVEL,94,97,1,8
+2026,2026-11-15,Paris,Gravelines-Dunkerque,113,87,0,8
 2026,2026-11-15,Strasbourg,Boulazac,87,75,0,8
-2026,2026-11-21,Cholet,Boulazac,86,81,0,9
-2026,2026-11-21,Nanterre,Strasbourg,71,79,0,9
-2026,2026-11-22,ASVEL,JL Bourg,91,101,0,9
-2026,2026-11-22,Paris,Gravelines-Dunkerque,113,87,0,9
 2026,2026-11-23,Dijon,Nanterre,91,101,0,9
 2026,2026-12-01,Dijon,Limoges,108,96,0,10
 2026,2026-12-01,Nancy,Cholet,76,85,0,10
@@ -50,6 +47,7 @@ season,date,home,away,hp,ap,ot,journee
 2026,2026-12-17,Roanne,Nanterre,93,83,0,12
 2026,2026-12-25,Nancy,Pau-Lacq-Orthez,84,70,0,13
 2026,2026-12-25,Roanne,Limoges,85,82,0,13
+2026,2027-01-02,Cholet,Boulazac,86,81,0,14
 2026,2027-01-02,Le Mans,Pau-Lacq-Orthez,106,97,1,14
 2026,2027-01-02,Nancy,Nanterre,80,65,0,14
 2026,2027-01-10,Nancy,Limoges,77,79,0,15
@@ -75,10 +73,12 @@ season,date,home,away,hp,ap,ot,journee
 2026,2027-03-23,Gravelines-Dunkerque,Nancy,96,89,0,24
 2026,2027-03-23,Le Mans,ASVEL,109,93,0,24
 2026,2027-03-23,Saint-Quentin,Strasbourg,94,98,0,24
+2026,2027-03-31,ASVEL,JL Bourg,91,101,0,25
 2026,2027-03-31,Gravelines-Dunkerque,Le Mans,97,103,1,25
 2026,2027-03-31,Nanterre,Chalon,93,81,0,25
 2026,2027-03-31,Pau-Lacq-Orthez,Strasbourg,84,89,0,25
 2026,2027-04-08,Gravelines-Dunkerque,ASVEL,65,70,0,26
+2026,2027-04-08,Nanterre,Strasbourg,71,79,1,26
 2026,2027-04-16,Boulazac,Le Mans,72,97,0,27
 2026,2027-04-16,JL Bourg,Chalon,90,77,0,27
 2026,2027-04-24,Boulazac,Gravelines-Dunkerque,83,69,0,28
